@@ -1,0 +1,22 @@
+artifact_path: file:///home/hoaibao174/mlops-course-students/mlruns/889254684107817779/models/m-c1ea4f7a317c44728305881f529b1e52/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.6
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.5.1
+model_id: m-c1ea4f7a317c44728305881f529b1e52
+model_size_bytes: 2118
+model_uuid: m-c1ea4f7a317c44728305881f529b1e52
+prompts: null
+run_id: 3a2ba70190854b40977dc2ac84b8f4a5
+utc_time_created: '2025-11-14 16:11:40.141506'

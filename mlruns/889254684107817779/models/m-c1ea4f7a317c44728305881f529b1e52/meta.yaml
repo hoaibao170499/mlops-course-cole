@@ -1,0 +1,10 @@
+artifact_location: file:///home/hoaibao174/mlops-course-students/mlruns/889254684107817779/models/m-c1ea4f7a317c44728305881f529b1e52/artifacts
+creation_timestamp: 1763136700108
+experiment_id: '889254684107817779'
+last_updated_timestamp: 1763136704866
+model_id: m-c1ea4f7a317c44728305881f529b1e52
+model_type: null
+name: model
+source_run_id: 3a2ba70190854b40977dc2ac84b8f4a5
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/hoaibao174/mlops-course-students/mlruns/889254684107817779/3a2ba70190854b40977dc2ac84b8f4a5/artifacts
+end_time: 1763136704872
+entry_point_name: ''
+experiment_id: '889254684107817779'
+lifecycle_stage: active
+run_id: 3a2ba70190854b40977dc2ac84b8f4a5
+run_name: housing_linear_regression_1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763136699941
+status: 3
+tags: []
+user_id: hoaibao174

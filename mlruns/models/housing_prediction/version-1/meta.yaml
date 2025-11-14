@@ -1,0 +1,15 @@
+creation_timestamp: 1763140177905
+current_stage: None
+deployment_job_state: null
+description: ''
+last_updated_timestamp: 1763140177905
+model_id: m-c1ea4f7a317c44728305881f529b1e52
+name: housing_prediction
+run_id: 3a2ba70190854b40977dc2ac84b8f4a5
+run_link: ''
+source: file:///home/hoaibao174/mlops-course-students/mlruns/889254684107817779/models/m-c1ea4f7a317c44728305881f529b1e52/artifacts
+status: READY
+status_message: null
+storage_location: file:///home/hoaibao174/mlops-course-students/mlruns/889254684107817779/models/m-c1ea4f7a317c44728305881f529b1e52/artifacts
+user_id: null
+version: 1
