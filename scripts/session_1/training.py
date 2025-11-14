@@ -28,6 +28,7 @@ def train():
 
     logger.info(f"Data path: {DATA_PATH}")
     logger.info(f"Artifact dir: {ARTIFACT_DIR}")
+    
     import pandas as pd
 
     logger.info("Loading dataset...")

@@ -1,0 +1,6 @@
+artifact_location: file:///home/hoaibao174/mlops-course-students/mlruns/889254684107817779
+creation_time: 1763136699461
+experiment_id: '889254684107817779'
+last_update_time: 1763136699461
+lifecycle_stage: active
+name: housing_price_training
